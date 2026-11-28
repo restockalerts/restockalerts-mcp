@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.restockalerts/restockalerts-mcp",
+  "title": "RestockAlerts — Hermès Bag Restock Tracker",
+  "description": "Hermès Picotin, Lindy and Bolide sizes, colors and restock history, plus your own restock alerts.",
+  "version": "1.0.0",
+  "websiteUrl": "https://restockalerts.com/",
+  "repository": {
+    "url": "https://github.com/restockalerts/restockalerts-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.restockalerts.com/mcp"
+    }
+  ]
+}
