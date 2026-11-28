@@ -95,7 +95,7 @@ To use account tools (`get_profile`, `list_my_alerts`, and `set_hermes_alert`), 
 
 The service supports the OAuth authorization code flow, PKCE S256, and Dynamic Client Registration (DCR). Clients that support DCR can register themselves. Ordinary users do not need to create an OAuth client or paste a client secret. Login behavior still depends on the client; not every app or version will present the same experience.
 
-Account tools only access the signed-in user's own alerts. Enabling an alert requires a valid paid Hermès subscription for that market. See [pricing](https://restockalerts.com/#pricing) and manage alerts at [https://restockalerts.com/alerts/](https://restockalerts.com/alerts/).
+Account tools only access the signed-in user's own alerts. Enabling an alert requires a valid paid Hermès subscription for that market. See [pricing](https://restockalerts.com/#pricing).
 
 ## Historical Data Window
 
