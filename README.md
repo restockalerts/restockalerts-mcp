@@ -1,5 +1,7 @@
 # RestockAlerts MCP
 
+[![RestockAlerts MCP connector](https://glama.ai/mcp/connectors/io.github.restockalerts/restockalerts-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.restockalerts/restockalerts-mcp)
+
 [RestockAlerts](https://restockalerts.com) MCP is a remotely hosted Model Context Protocol (MCP) server. Connect a compatible AI assistant to browse supported Hermès styles, look up product details and historical restock observations, and manage your own RestockAlerts reminders.
 
 This repository is the public connection guide for the hosted service. You do not need to deploy a server, and this repository does not contain server source code.
@@ -23,6 +25,8 @@ https://mcp.restockalerts.com/.well-known/oauth-protected-resource
 ```
 
 ## Quick Start
+
+Full setup walkthrough: [How to set up and use the RestockAlerts MCP server](https://restockalerts.com/guide/how-to-setup-and-use-restockalerts-mcp-server/) · [日本語: RestockAlerts MCPサーバーの設定と使い方](https://restockalerts.com/ja/guide/how-to-setup-and-use-restockalerts-mcp-server/) · [Español: cómo configurar el servidor MCP de RestockAlerts](https://restockalerts.com/es/guide/how-to-setup-and-use-restockalerts-mcp-server/)
 
 1. In a compatible MCP client, add a remote MCP server.
 2. Set the server URL to `https://mcp.restockalerts.com/mcp`.
